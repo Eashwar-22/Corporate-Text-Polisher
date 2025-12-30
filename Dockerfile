@@ -16,8 +16,8 @@ RUN pip install --no-cache-dir --upgrade pip && \
 # Copy source code
 COPY . .
 
-# Expose Streamlit port
-EXPOSE 8501
+# Expose Streamlit port (HF Spaces defaults to 7860)
+EXPOSE 7860
 
 # Entry point
-CMD ["streamlit", "run", "app.py", "--server.address=0.0.0.0"]
+CMD ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=7860"]
