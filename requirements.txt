@@ -1,0 +1,10 @@
+transformers
+torch
+streamlit
+onnxruntime
+# optimum
+# accelerate
+sentencepiece
+protobuf
+# pandas
+# numpy
